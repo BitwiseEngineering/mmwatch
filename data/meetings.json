@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-18T20:52:45+00:00",
+ "generated_at": "2026-12-02T11:18:04+00:00",
  "meetings": [
   {
    "body": "Board of Supervisors",
@@ -754,6 +754,113 @@
     "Budget"
    ],
    "uid": "0c752c9be0469af6"
+  },
+  {
+   "body": "Personnel Committee",
+   "cancelled": false,
+   "jurisdiction": "City of Peshtigo",
+   "location": "council chambers, City Hall, 331 French St",
+   "source_date": "2026-11-30",
+   "source_url": "https://www.ehextra.com/records/public-meetings/article_60a8c7a0-2b29-4da9-bdf8-93a1450067bd.html",
+   "start": "2026-11-30T11:00:00",
+   "topics": [
+    "CDL tuition reimbursement program",
+    "Move into closed session to discuss public works vacancies and city legal service",
+    "Reconvene into open session"
+   ],
+   "uid": "8f934bb5518ca679"
+  },
+  {
+   "body": "Room Tax Commission",
+   "cancelled": false,
+   "jurisdiction": "City of Marinette",
+   "location": "council chambers, City Hall, 1905 Hall Ave",
+   "source_date": "2026-11-30",
+   "source_url": "https://www.ehextra.com/records/public-meetings/article_60a8c7a0-2b29-4da9-bdf8-93a1450067bd.html",
+   "start": "2026-12-01T11:00:00",
+   "topics": [
+    "Funds for Christmas in Marinette",
+    "Funds for mixed martial arts event at the Community REC Center on Jan",
+    "2026 events"
+   ],
+   "uid": "4db7a1aff7041c51"
+  },
+  {
+   "body": "Finance and Insurance Committee",
+   "cancelled": false,
+   "jurisdiction": "City of Marinette",
+   "location": "council chambers, City Hall, 1905 Hall Ave",
+   "source_date": "2026-11-30",
+   "source_url": "https://www.ehextra.com/records/public-meetings/article_60a8c7a0-2b29-4da9-bdf8-93a1450067bd.html",
+   "start": "2026-12-01T16:10:00",
+   "topics": [
+    "Tax increment budget changes for 2027"
+   ],
+   "uid": "47fc0c2b606ef515"
+  },
+  {
+   "body": "Board of Public Works",
+   "cancelled": false,
+   "jurisdiction": "City of Marinette",
+   "location": "council chambers, City Hall, 1905 Hall Ave",
+   "source_date": "2026-11-30",
+   "source_url": "https://www.ehextra.com/records/public-meetings/article_60a8c7a0-2b29-4da9-bdf8-93a1450067bd.html",
+   "start": "2026-12-01T16:20:00",
+   "topics": [
+    "Change order request for construction on Eggner and Wells streets"
+   ],
+   "uid": "1abc33e2050810cd"
+  },
+  {
+   "body": "Common Council",
+   "cancelled": false,
+   "jurisdiction": "City of Marinette",
+   "location": "council chambers, City Hall, 1905 Hall Ave",
+   "source_date": "2026-11-30",
+   "source_url": "https://www.ehextra.com/records/public-meetings/article_60a8c7a0-2b29-4da9-bdf8-93a1450067bd.html",
+   "start": "2026-12-01T16:30:00",
+   "topics": [
+    "Update on Ell Court railroad crossing",
+    "TYCO\u2019s Site Access Agreement",
+    "Cemetery management system",
+    "Change order request for construction on Eggner and Wells streets",
+    "EMS memorandum of understanding",
+    "2027 tax levy and operational budget"
+   ],
+   "uid": "ecfa8287e5ed054e"
+  },
+  {
+   "body": "Common Council",
+   "cancelled": false,
+   "jurisdiction": "City of Peshtigo",
+   "location": "council chambers, City Hall, 331 French St",
+   "source_date": "2026-11-30",
+   "source_url": "https://www.ehextra.com/records/public-meetings/article_60a8c7a0-2b29-4da9-bdf8-93a1450067bd.html",
+   "start": "2026-12-01T18:00:00",
+   "topics": [
+    "Appointment of Director of Public Works",
+    "Authorization of zoning and planning work",
+    "Organizational structure for future city staffing",
+    "Badger park electrical upgrades",
+    "Resolution No",
+    "2026-06, declaring city\u2019s intent to convey city-owned property located at 331 French Street (Parcel No",
+    "271-1320), known as the Landmark Property, for nominal consideration of $1 following demolition"
+   ],
+   "uid": "a537658b0eb023d5"
+  },
+  {
+   "body": "Plan Commission",
+   "cancelled": false,
+   "jurisdiction": "City of Marinette",
+   "location": "council chambers, City Hall, 1905 Hall Ave",
+   "source_date": "2026-11-30",
+   "source_url": "https://www.ehextra.com/records/public-meetings/article_60a8c7a0-2b29-4da9-bdf8-93a1450067bd.html",
+   "start": "2026-12-02T15:00:00",
+   "topics": [
+    "Amend zoning district map to change the zoning designation of the following Parcel Numbers: 251-01415.001, 251-01415.003 and 251-01415.004, and assigned address of 1510 University Drive, Marinette, WI to rezone from I-1 Institutional District to MU Mixed Use District",
+    "Site plan for Chalk and Iron Nutrition"
+   ],
+   "uid": "7426784a0a3d0ac6"
   }
  ]
 }
